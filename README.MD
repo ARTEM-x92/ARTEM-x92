@@ -34,5 +34,4 @@ I Have A Button For Launching nuclear Repos -- Git_Repo_Publish.sh
 It's Ready To Use
 
 
-
-![banner_wide_dark](https://github.com/ARTEM-x92/ARTEM-x92/blob/main/Media/Photo/DoomsDay-Clock.jpg)
+![banner_wide_dark](https://github.com/ARTEM-x92/ARTEM-x92/blob/main/Media/Photo/DoomsDay-Clock_90Sec.jpg)
