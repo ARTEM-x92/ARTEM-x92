@@ -29,6 +29,6 @@ EMAIL:  tarasov.artem.x92@tuta.io
 Empty!
 
 
-I Have A Button For Launching NuClear Repos -- Git_Repo_Publish.sh
+I Have A Button For Launching nuclear Repos -- Git_Repo_Publish.sh
 
 It's Ready To Use
